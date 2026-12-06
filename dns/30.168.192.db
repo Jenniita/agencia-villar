@@ -1,0 +1,11 @@
+$TTL 86400
+@       IN  SOA ns1.agenciaVillar.lan. admin.agenciaVillar.lan. (
+                2026120601  ; serial
+                3600        ; refresh
+                1800        ; retry
+                604800      ; expire
+                86400 )     ; minimum
+
+        IN  NS      ns1.agenciaVillar.lan.
+
+10      IN  PTR     srv.agenciaVillar.lan.

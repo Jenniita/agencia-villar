@@ -1,0 +1,6 @@
+*.key
+*.pem
+*.orig
+*.bak
+*.tar.gz
+*.pcap

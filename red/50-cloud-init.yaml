@@ -1,0 +1,13 @@
+network:
+  version: 2
+  ethernets:
+    eth0:
+      dhcp4: true
+      dhcp4-overrides:
+        use-dns: false
+    eth1:
+      dhcp4: false
+      addresses: [192.168.30.10/24]
+      nameservers:
+        addresses: [192.168.30.10]
+        search: [agenciaVillar.lan]
