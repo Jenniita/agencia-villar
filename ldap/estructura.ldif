@@ -1,0 +1,23 @@
+dn: ou=clientes,dc=agenciaVillar,dc=lan
+objectClass: organizationalUnit
+ou: clientes
+
+dn: ou=grupos,dc=agenciaVillar,dc=lan
+objectClass: organizationalUnit
+ou: grupos
+
+dn: ou=servicios,dc=agenciaVillar,dc=lan
+objectClass: organizationalUnit
+ou: servicios
+
+dn: cn=clientes,ou=grupos,dc=agenciaVillar,dc=lan
+objectClass: posixGroup
+cn: clientes
+gidNumber: 5000
+
+dn: cn=proftpd,ou=servicios,dc=agenciaVillar,dc=lan
+objectClass: organizationalRole
+objectClass: simpleSecurityObject
+cn: proftpd
+description: Cuenta de servicio de ProFTPD (solo lectura)
+userPassword: CAMBIAR
