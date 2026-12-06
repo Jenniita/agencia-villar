@@ -1,0 +1,11 @@
+dn: uid=prueba,ou=clientes,dc=agenciaVillar,dc=lan
+objectClass: inetOrgPerson
+objectClass: posixAccount
+uid: prueba
+cn: prueba
+sn: prueba
+uidNumber: 10000
+gidNumber: 5000
+homeDirectory: /srv/hosting/prueba
+loginShell: /usr/sbin/nologin
+userPassword: CAMBIAR
